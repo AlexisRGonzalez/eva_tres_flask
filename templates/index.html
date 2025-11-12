@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Principal - Evaluación Web</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background-color: #f4f4f4; }
+        .container { text-align: center; padding: 30px; border-radius: 8px; background-color: white; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .button { display: block; width: 200px; padding: 15px; margin: 15px auto; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; font-size: 1.2em; border: none; cursor: pointer; }
+        .button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Selecciona un Ejercicio</h1>
+        <a href="{{ url_for('ejercicio1_ruta') }}" class="button">Ejercicio 1</a>
+        <a href="{{ url_for('ejercicio2_ruta') }}" class="button">Ejercicio 2</a>
+    </div>
+</body>
+</html>
